@@ -37,7 +37,7 @@ source_suffix = [".rst", ".md"]
 master_doc = "index"
 
 # General information about the project.
-project = 'ScyllaDB IoT Example Documentation'
+project = 'ScyllaDB IoT Example'
 copyright = str(date.today().year) + ', ScyllaDB. All rights reserved.'
 author = u'Scylla Project Contributors'
 
