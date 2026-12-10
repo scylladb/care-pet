@@ -4,3 +4,11 @@ but a later .hero rule overrides it on wide screens. */
 .landing--floating .hero {
     padding-bottom: 100px;
 }
+
+/* On small screens the theme places the hero image over the top right of
+the hero, where it covers the text. Hide it there. */
+@media screen and (max-width: 639px) {
+    .hero__img {
+        display: none;
+    }
+}
