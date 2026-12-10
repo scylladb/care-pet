@@ -1,0 +1,6 @@
+/* Leave room between the hero content and the cards that float over the
+bottom of the hero. The theme sets this padding for floating landing pages,
+but a later .hero rule overrides it on wide screens. */
+.landing--floating .hero {
+    padding-bottom: 100px;
+}

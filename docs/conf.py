@@ -99,6 +99,9 @@ html_context = {'html_baseurl': html_baseurl}
 # They are copied to the output’s _static directory.
 html_static_path = ["_static"]
 
+# These paths are relative to html_static_path
+html_css_files = ["css/custom.css"]
+
 # -- Options for myst parser ----------------------------------------
 myst_enable_extensions = ["colon_fence"]
 
