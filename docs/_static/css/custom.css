@@ -6,9 +6,15 @@ but a later .hero rule overrides it on wide screens. */
 }
 
 /* On small screens the theme places the hero image over the top right of
-the hero, where it covers the text. Hide it there. */
+the hero, where it covers the text. Hide it there, and let the title and text
+use the space the theme keeps free for the image. */
 @media screen and (max-width: 639px) {
     .hero__img {
         display: none;
+    }
+
+    .hero__title,
+    .hero__text {
+        max-width: none;
     }
 }
