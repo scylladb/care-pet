@@ -8,7 +8,7 @@ This plugin allows connecting Scylla or Appahe Cassandra to Grafana.
 
 ## What is Scylla Grafana Data Source Backend Plugin?
 
-A [Backend plugins](https://grafana.com/docs/grafana/latest/developers/plugins/backend/) is a type of data-source plugin that runs on the server.
+A [Backend plugins](https://grafana.com/developers/plugin-tools/key-concepts/backend-plugins/) is a type of data-source plugin that runs on the server.
 That means that that from IP connectivity, your Database (Scylla or Appache Cassanra) should be accessible from the grafana server.
 
 
@@ -85,7 +85,7 @@ yarn build
 
 ### Backend
 
-1. Update [Grafana plugin SDK for Go](https://grafana.com/docs/grafana/latest/developers/plugins/backend/grafana-plugin-sdk-for-go/) dependency to the latest minor version:
+1. Update [Grafana plugin SDK for Go](https://grafana.com/developers/plugin-tools/key-concepts/backend-plugins/grafana-plugin-sdk-for-go/) dependency to the latest minor version:
 
 ```bash
 go get -u github.com/grafana/grafana-plugin-sdk-go
@@ -103,4 +103,4 @@ mage -l
 
 ## Learn more
 
-- [Grafana plugin SDK for Go](https://grafana.com/docs/grafana/latest/developers/plugins/backend/grafana-plugin-sdk-for-go/)
+- [Grafana plugin SDK for Go](https://grafana.com/developers/plugin-tools/key-concepts/backend-plugins/grafana-plugin-sdk-for-go/)
